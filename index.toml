@@ -1701,11 +1701,6 @@ file = "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "mods/entityculling.pw.toml"
-hash = "28d0a8aebb1bf7be8b1acef07b9809e1e200f32d85164895990028857a30f18f"
-metafile = true
-
-[[files]]
 file = "mods/epic-knights-addon.pw.toml"
 hash = "5b88aa4a652e8a5665e03b7d9b6037be8086514dbe8c3c6accf644f35b8f4a96"
 metafile = true
