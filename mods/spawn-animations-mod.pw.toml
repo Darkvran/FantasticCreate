@@ -1,0 +1,13 @@
+name = "Spawn Animations [Server] [Fabric/NeoForge]"
+filename = "spawnanimations-v1.11.7-bump-mc1.17-26.4.9-mod.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3ef04ae61d438de13808c127d9db937622432275"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10368055
+project-id = 1223719

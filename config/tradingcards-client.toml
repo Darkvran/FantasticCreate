@@ -1,0 +1,22 @@
+# Show a pack's cards face up straight away, without tearing it open and flipping them.
+skipPackAnimation = false
+
+# The moving shimmer on Prismatic cards.
+holoEffects = true
+
+# Mobs on cards turn gently from side to side.
+spinMobs = true
+
+# A card in an item frame shows its mob standing out in front of it, like on a Card Table. Off (the default): drawn flat into the card, as in your hand.
+framedMobs = false
+
+# With Body Language installed: do the Big Pull emote after pulling a Prismatic or top-rarity card.
+celebratePulls = true
+
+# With Hindsight installed: mark big pulls on the recording (yours and the ones announced for others) and save a clip of yours.
+hindsightMoments = true
+
+# The Trading Cards button in your inventory (decks, leaderboards, credits), on servers with Trading Cards. AUTO: in FTB Library's sidebar when FTB Library is installed, otherwise our own button beside the recipe book. ALWAYS: our own button, even with FTB Library. OFF: no button (the key and /tradingcards hub still work).
+# One of: AUTO, ALWAYS, OFF (default AUTO)
+inventoryButton = "AUTO"
+

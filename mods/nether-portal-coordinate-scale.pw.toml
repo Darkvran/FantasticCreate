@@ -1,0 +1,13 @@
+name = "Nether Portal Coordinate Scale"
+filename = "netherportalcoordinatescale-neoforge-1.21.1-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "18e514eb409148496150e44c803991ca2f6da21f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8691931
+project-id = 1282016

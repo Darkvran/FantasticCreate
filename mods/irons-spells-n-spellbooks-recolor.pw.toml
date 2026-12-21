@@ -1,0 +1,13 @@
+name = "Iron's Spells 'n Spellbooks: Recolor"
+filename = "recolor_tablet-1.4.0+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6b4f66c0706083ba7650cddb29a70042f11ad2e7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9326516
+project-id = 1650140

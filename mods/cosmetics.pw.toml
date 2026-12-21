@@ -1,0 +1,13 @@
+name = "Cosmetica"
+filename = "cosmetica-neoforge-2.0.2-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d068c37999b25b0411e0206e3822b6abf156e21b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9412512
+project-id = 581009

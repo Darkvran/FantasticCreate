@@ -1,0 +1,13 @@
+name = "Trading Cards"
+filename = "tradingcards-neoforge-1.21.1-1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ea751e48f169813723f640cbd0e102312ccfea96"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10357140
+project-id = 1770672

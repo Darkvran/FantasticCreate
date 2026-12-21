@@ -1,0 +1,106 @@
+[drops]
+# Multiplies every card's drop chance (each rarity and card sets its own in the datapack). 0 turns mob drops off.
+# Default: 1.0, from 0.0 to 100.0
+dropMultiplier = 1.0
+
+# Only mobs killed by a player (or their arrows, tamed wolves and so on) drop cards.
+dropsNeedPlayer = true
+
+# How much each level of Looting adds to the drop chance, as a share of it (0.5 = +50% per level).
+# Default: 0.5, from 0.0 to 10.0
+lootingBonus = 0.5
+
+# The chance a dropped card is a Prismatic one, the rarest finish. Packs set their own chance.
+# Default: 0.005, from 0.0 to 1.0
+dropFoilChance = 0.005
+
+[automaticCards]
+# Give every mob without a card file a card of its own, in a set named after its mod.
+autoCards = true
+
+# Also for vanilla mobs (ones a datapack turned off, or new ones the built-in sets don't have yet). It doesn't remove the built-in cards: builtInCards does.
+autoCardsVanilla = false
+
+# Use the cards that come with Trading Cards. false leaves them all out (and the packs that only had them), for a server with only its own cards.
+builtInCards = true
+
+# Mobs ("somemod:dummy") or whole mods ("somemod") that never get an automatic card.
+autoCardsExclude = []
+
+[collecting]
+# Give a set's reward (from its datapack file) the first time a player's binder holds the whole set.
+setRewards = true
+
+# Wandering traders sell booster packs (each pack's file sets its price, or leaves it out).
+traderPacks = true
+
+# A Prismatic card trades in at the Card Shop for this many times its rarity's shard value (Foil 2, Full Art 3, Ghost 6).
+# Default: 10, from 1 to 100
+foilShardMultiplier = 10
+
+# Cards can come as Foil (about 1 in 50), Full Art (1 in 100) or Ghost (1 in 125) copies, rolled when pulled or dropped. Only the look changes.
+cardFinishes = true
+
+# Give every Prismatic, Full Art and Ghost card, and every card of the rarest rarity, a print number on this server ("#007").
+numberedPrints = true
+
+# Anyone can look through another player's binder with /tradingcards binder <player> (operators always can).
+publicBinders = true
+
+# Tell the whole server when someone pulls (or a mob drops) a card of this rarity or rarer. Empty = never.
+# Default: "tradingcards:netherite"
+announceRarity = "tradingcards:netherite"
+
+# Also announce every Prismatic and Ghost card.
+announcePrismatic = true
+
+# Seasonal sets and packs (Spooky, Winter...) are around all year instead of only in their season.
+seasonsAllYear = false
+
+# Pretend today is this date for seasons, as month-day ("10-31"). Empty = the real date.
+# Default: ""
+seasonDate = ""
+
+[trading]
+# Allow any item on the trade screen, not just the ones tagged #tradingcards:tradeable (cards, packs and binders).
+tradeAnyItem = false
+
+# How close two players must be to start a trade, in blocks. 0 = anywhere, even in another dimension.
+# Default: 32, from 0 to 100000
+tradeDistance = 32
+
+[play]
+# Cards in a player's hand show their back to everyone else, so card games played by hand stay secret. The holder still sees the face. Sent to players when they join and on /reload.
+hideHeldCards = false
+
+[duels]
+# Card Tables host duels (off: the table is only furniture).
+enableDuels = true
+
+# How long a turn can last before it ends by itself.
+# Default: 60, from 10 to 600
+turnSeconds = 60
+
+# The fewest cards a deck (the cards in a Deck Box that can duel) needs.
+# Default: 20, from 1 to 54
+minDeckSize = 20
+
+# Card shards for winning a duel against another player (none against the table).
+# Default: 3, from 0 to 1000
+winShards = 3
+
+[deckBoxes]
+# A Deck Box belongs to the first player to use it: only they (and the players they share it with, from the box's screen) can open it, break it, pick it up, pull cards out with a hopper or draw from it with a Card Drawer. Off: any player can, as before 1.1.0.
+lockDeckBoxes = true
+
+# Operators can turn on box admin mode (/tradingcards boxadmin) to open, break and manage anyone's Deck Box (to help a player, or settle a dispute). Being an operator alone isn't enough, so players on a LAN world with cheats on stay out of each other's boxes.
+operatorsOpenAnyBox = true
+
+[leaderboard]
+# Send duel results between players (the standard game only, never a datapack's own game) to Hardline Interactive's worldwide leaderboard. What's sent: each duel's two players' names and Minecraft account ids, who won and how many turns. Only servers with online-mode accounts count. Off by default; the server leaderboard works either way.
+uploadResults = false
+
+# Where the global leaderboard lives. Leave it as it is unless Hardline Interactive tells you otherwise.
+# Default: "https://hardlineinteractive.com/api/tcg"
+globalUrl = "https://hardlineinteractive.com/api/tcg"
+

@@ -1,0 +1,13 @@
+name = "Farmer's Delight: Meal Mastery"
+filename = "mealmastery-neoforge-1.21.1-1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "48c479ee7cac311f96cf49d8dc8cb8d668be589d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8612982
+project-id = 1630823

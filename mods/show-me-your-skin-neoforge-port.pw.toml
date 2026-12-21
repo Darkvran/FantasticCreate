@@ -1,0 +1,13 @@
+name = "Show Me Your Skin! (Neoforge Port)"
+filename = "show-me-your-skin-neoforge-2.1.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1e39cee76073b3169c9ecb18932b04cd8734a241"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9583639
+project-id = 1623663

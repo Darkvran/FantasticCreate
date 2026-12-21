@@ -1,0 +1,9 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"chromeware:surgery_chair"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:ram_upgrade"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:identity_scrambler"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:self_ice"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:kiroshi_optics"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:stalker"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
