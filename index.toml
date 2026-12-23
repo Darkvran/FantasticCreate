@@ -386,7 +386,7 @@ hash = "555bcb4dbdedd14978ba2cf48f8495e377fbf7e46a60be0d81b4c27703bb07dc"
 
 [[files]]
 file = "config/cosmetica/cosmetica.properties"
-hash = "76e65722ab385c839445790a5039750e0f11bd0407b5d4ffa338430f3123d811"
+hash = "769cbbc4a7e89c6cb809e1a71944aa2b9a07bc1cce1b7e240dc685ca23c6ca13"
 
 [[files]]
 file = "config/cosmetica/pack_settings.json.disabled"
@@ -666,7 +666,7 @@ hash = "a4e7d2d6bac537024dda0a613d6edfbb114cb4971e692e010cf5a43cb743e675"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "dd6574a95a8f3fa53d296b2e1f42ab1844ad45be2653e8698a00b1a224789eb9"
+hash = "2273ec57e4f25d70cec86de0eedff48db4453973444612951aff4ca8bdffb47a"
 
 [[files]]
 file = "config/farmers_heaters-common.toml"
@@ -758,7 +758,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "3347371ff7a3adffafb334a1fb69eaa55ec4e003490756b1add6c549094cdc09"
+hash = "4f39459d0f96867e79beb18d22dab557c3d1826fb1dec374e94b0d136af96cb0"
 
 [[files]]
 file = "config/irons_spellbooks-client.toml"
@@ -841,6 +841,10 @@ file = "config/jei/world/local/Новый мир/lookupHistory.json"
 hash = "d95817fa3415499241a7419101e7fd7d3aa93d43f2bef911ea14b8f6ed9d605d"
 
 [[files]]
+file = "config/jei/world/server/Сервер Minecraft (213_171_18_167 32002)/lookupHistory.json"
+hash = "c500acd3daa6abcf94a22c1cd247f6c4a2c0b6a7743c36d0e0392af4ece6d15f"
+
+[[files]]
 file = "config/lendersdelight-common.toml"
 hash = "63047118f18e7ced350c2504028a6c3f8ee3027f7ac6b3887eda38f5833f844e"
 
@@ -851,6 +855,14 @@ hash = "6dbb0d45f2e22b59a827c84b7695d652ebdd3545134b7432d2b2cc2e5495069e"
 [[files]]
 file = "config/litematica.json"
 hash = "c564d7a056d84eef8b8005dc1d57a92c62b9fcdc51268dfd57458b2c797d8348"
+
+[[files]]
+file = "config/litematica/litematica_213.171.18.167_32002.json"
+hash = "12174fd2e7b7105aa4aa98a486df7baa470fd770ff30a731cf314c4fd571701a"
+
+[[files]]
+file = "config/litematica/litematica_213.171.18.167_32002_dim_minecraft_overworld.json"
+hash = "adcadb841e38244e0121845e5c11366cb7fca48d1e6518db75eb8369eb9cc582"
 
 [[files]]
 file = "config/litematica/litematica_Новый мир.json"
@@ -1026,7 +1038,7 @@ hash = "dd7b57375d24bdb15083a8cf66226fc0480159d31fb672cec4d8dcd6f27f1a5b"
 
 [[files]]
 file = "config/showmeyourskin.json"
-hash = "654a506cb028e058115ffc9c6a918bfdbf5f63f2a226e36b6744fc3888c58e19"
+hash = "7f679e06098d7902f891f0cb9fbe8044393b6db0644df69b3363aecaea2abe99"
 
 [[files]]
 file = "config/simplycataclysm-startup.toml"
@@ -1254,7 +1266,7 @@ hash = "a3440b61fdcd1dabfd525863005b3da7b281aab793a9a15ffa94d69b34f46449"
 
 [[files]]
 file = "config/surveyor.toml"
-hash = "f3f9222d11370cb124092afb4f8a85673f1d2a3a7c99711290712d7de126aeb0"
+hash = "ccea173ac9ac1d6fb82d2a4807e6721e911cc0bbe353d99147a5da8c71d81e17"
 
 [[files]]
 file = "config/tectonic.json"
@@ -1387,6 +1399,10 @@ hash = "0c49b5ef447a7f09100e9a210888a7347fbda0aa75322063991f6063b25fe3f9"
 [[files]]
 file = "mods/[1.21.1] Roll Delight-1.3.0-neoforge.jar"
 hash = "ac3a36ab3d214f6eb2cf1cdab5a656d2ac159b663c65cd1ab9dadcd8fca22f9a"
+
+[[files]]
+file = "mods/aa4-atlas-1.1.2+1.21.jar"
+hash = "16dbdfcd6bdfbef2e2035aead529ebd75411b94b8158466ee911ae0b78bc5d38"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
